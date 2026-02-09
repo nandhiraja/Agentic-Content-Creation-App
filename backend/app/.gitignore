@@ -1,0 +1,7 @@
+.venv
+.env
+app.log
+.log
+static
+__pycache__/
+

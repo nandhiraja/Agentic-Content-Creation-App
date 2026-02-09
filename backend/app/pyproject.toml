@@ -1,0 +1,16 @@
+[project]
+name = "agentic-content-creation-app"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.128.2",
+    "groq>=1.0.0",
+    "huggingface-hub>=1.4.1",
+    "ollama>=0.6.1",
+    "pillow>=12.1.0",
+    "pydantic-settings>=2.12.0",
+    "requests>=2.32.5",
+    "uvicorn>=0.40.0",
+]
